@@ -27,9 +27,8 @@ This tool performs RF link budget analysis essential for satellite mission desig
 Requires MATLAB R2020a or later with Communications Toolbox.
 
 ```matlab
-% Clone or download this repository
-% Add MATLAB folder to path
-addpath('J:\Job Bot\Satellite Engineering Track\Projects\RF_Link_Budget_Calculator\MATLAB');
+% Clone or download this repository, then from the repository root:
+addpath(fullfile(pwd, 'MATLAB'));
 ```
 
 ## Quick Start
@@ -217,3 +216,7 @@ GitHub: github.com/dvvansia
 
 ---
 *Part of Satellite Engineering Track portfolio projects for career in spacecraft avionics and communication systems.*
+
+## License
+
+MIT, see [LICENSE](LICENSE).
