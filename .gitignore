@@ -1,0 +1,5 @@
+# MATLAB autosave and cache
+*.asv
+*.mex*
+slprj/
+*.autosave
