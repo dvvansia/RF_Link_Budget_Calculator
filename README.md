@@ -206,7 +206,7 @@ Margin ≥ 3-6 dB recommended for reliability
 
 ## License
 
-MIT License - Educational and research use.
+MIT License, see [LICENSE](LICENSE). Educational and research use.
 
 ## Author
 
@@ -216,7 +216,3 @@ GitHub: github.com/dvvansia
 
 ---
 *Part of Satellite Engineering Track portfolio projects for career in spacecraft avionics and communication systems.*
-
-## License
-
-MIT, see [LICENSE](LICENSE).
